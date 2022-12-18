@@ -1,0 +1,7 @@
+| Days        | **Bonnie Li (Flex)**                           | **Gleb Mirzayev (Frontend)**              | **Jeremy Santiago (Backend)**                   | **Justin Hwang (Team Lead)** |
+|-------------|------------------------------------------------|-------------------------------------------|-------------------------------------------------|------------------------------|
+| Sun (12/18) | User auth frontend, navbar                     | Splash, styling                           | Trips model & routes, github                    | User auth backend, github    |
+| Mon (12/19) | Trip index & show page                         | Trip create & edit forms                  | Trips CRUD, validations, & seed                 | Google Maps API backend      |
+| Tue (12/20) | Add & style Google Maps on Trip show & index   | Google Maps API fetching & routing        | User model, routes, validations                 | Trip likes/voting backend    |
+| Wed (12/21) | Trip show page with voting/likes               | Splash page with trip index, voting/likes | Trip vote/likes, Trip member invitation         | Trip chat feed backend       |
+| Thu (12/22) | Chat feed in Trip Show page                    | Styling User Profiles & voting/likes UI   | Update Schema associations & validation testing | Styling flex                 |
