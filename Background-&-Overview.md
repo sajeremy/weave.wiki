@@ -11,6 +11,6 @@ Organizing a trip with family and friends can often become a daunting task that 
 ### Design Documents
 + [Functionality & MVP](https://github.com/sajeremy/weave/wiki/Functionality-&-MVP)
 + [Technologies & Technical Challenges](https://github.com/sajeremy/weave/wiki/Technologies-&-Technical-Challenges)
-+ [Group Members & Work Breakdown](#)
++ [Group Members & Work Breakdown](https://github.com/sajeremy/weave/wiki/Group-Members-&-Work-Breakdown)
 
 
