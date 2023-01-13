@@ -12,10 +12,10 @@
    + **Functionality:** Users will be able to search locations in the app through google maps API
    + **Backend:** auth token, update trip model to connect with location data from Google Maps API, model, api route, validations, seed data
    + **Frontend:** fetch requests, integrate Google Map with show & index pages, style maps and pages
-### 5. User Profiles & Trip Member Invitation
-   + **Functionality:** Users will have a profile to view their current and past trips and be able to invite other users to collaborate on a trip
-   + **Backend:** model, api route, validations, seed data, update Trips model with group member profiles, update Trip show page with voting/likes, provide access to Trip CRUD only to members
-   + **Frontend:** User show page, update Trip show page with voting/likes and member list, splash trip index with voting/likes on other group itineraries  
+### 5. Google Places Autocomplete API
+   + **Functionality:** Users will have recommended POI's based on search inputs and the API will return details on the POI.
+   + **Backend:** model, api route, validations for places with appropriate schema to accept POI details.
+   + **Frontend:** Update map and itinerary based on selected search results.
 ### 6. Email invites
    + **Functionality:** Users will be able to invite friends to join their trip via email.
    + **Backend:** Error handling to check if invited emails are associated with a registered user.
