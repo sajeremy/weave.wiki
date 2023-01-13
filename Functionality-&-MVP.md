@@ -16,8 +16,8 @@
    + **Functionality:** Users will have a profile to view their current and past trips and be able to invite other users to collaborate on a trip
    + **Backend:** model, api route, validations, seed data, update Trips model with group member profiles, update Trip show page with voting/likes, provide access to Trip CRUD only to members
    + **Frontend:** User show page, update Trip show page with voting/likes and member list, splash trip index with voting/likes on other group itineraries  
-### 6. Chat
-   + **Functionality:** Users will be able to share locations, itineraries, ideas over shared chat
-   + **Backend:** model, api route, validations, seed data, update Trip model with chat association
-   + **Frontend:** update chat in trip show page 
+### 6. Email invites
+   + **Functionality:** Users will be able to invite friends to join their trip via email.
+   + **Backend:** Error handling to check if invited emails are associated with a registered user.
+   + **Frontend:** Page to accept invites.
 ### 7. Deploy on Render
