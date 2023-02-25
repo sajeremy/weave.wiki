@@ -2,7 +2,7 @@
 
 Weave is a an interactive group trip planner app that allows users to collaborate on organizing trips. 
 
-[Weave Live Link](#) 
+[Weave Live Link](https://weavetravel.onrender.com/) 
 
 ## Background & Overview
 
